@@ -12,6 +12,15 @@ USER=username
 KEY=/path/to/key
 PORT=22
 
+# This is a draft for possible arguments
+#
+# echo "-o output file, otherwise write to stdout"
+# echo "-i path to private-key"
+# echo "-p port"
+# echo "-n subnet in form xxx.xxx.xxx"
+# echo "-u username"
+# echo "-r range in bash-format"
+# echo "--range-list comma-seperated list for hosts"
 
 if [ -e $CONFIG ]; then
 	echo "MAKE A BACKUP BITCH"
